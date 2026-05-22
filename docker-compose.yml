@@ -1,0 +1,8 @@
+services:
+  resume-screening-api:
+    build: .
+    ports:
+      - "8001:8000"
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
